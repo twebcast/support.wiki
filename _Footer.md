@@ -1,3 +1,3 @@
-Welcome to the support wiki!
+Welcome to the support of Twebcast!
 
 Choose matter under pages
