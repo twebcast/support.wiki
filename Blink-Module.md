@@ -1,4 +1,6 @@
-Blink will blink background color in different colors. Create a code module and define it as run on clients.
+## Blink will blink background color in different colors. 
+
+Create a code module and define it as run on clients.
 
 This code is an example for Code Model (first field)
 
