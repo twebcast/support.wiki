@@ -9,6 +9,7 @@
 * ability to set a pre-final-slide
 
 **Info:**
+
 Participants can only join a competition without any answers. 
 When a KO has reached the final all competition questions are disabled!! 
 You can click the competition in moderator panel and reset the competition, all previous answers are removed. 
