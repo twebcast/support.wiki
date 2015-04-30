@@ -10,7 +10,7 @@
 
 **Info:**
 
-Participants can only join a competition without any answers. 
+Participants can only join a competition without any answers.`br` 
 When a KO has reached the final all competition questions are disabled!! 
 You can click the competition in moderator panel and reset the competition, all previous answers are removed. 
 You can begin a competition on any question you want. All previous quiz questions are disabled. 
