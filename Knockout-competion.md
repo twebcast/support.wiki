@@ -10,7 +10,7 @@
 
 **Info:**
 
-Participants can only join a competition without any answers.<br> 
+Participants can only join a competition without any answers. In other words if the game has started there can´t jump in new participants since it`s a knockoutcompetion<br> 
 When a KO has reached the final all competition questions are disabled!! <br>
 You can click the competition in moderator panel and reset the competition, all previous answers are removed. 
 
