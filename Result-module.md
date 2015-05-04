@@ -1,1 +1,1 @@
-Result module
+With a result module you are able to set any result style you want. One way of use are if you want to show  a result in different layouts another if you don´t want to show the result directly after the question were asked. 
