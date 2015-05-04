@@ -1,4 +1,4 @@
-## Knock out competion
+## Knock out competition
 
 **Basics:**
 * Wrong answer kicks you out 
