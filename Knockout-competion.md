@@ -26,6 +26,8 @@ You can manually end a competition by going to the result of the final quiz ques
 The final result will always show as many in the top list as defined in the competition settings
 
 **Settings:**
+
+
 Make all your questions for your competition, you can use all types of questions that Twebcast supports. Don´t forget to set correct answer and set resultstyle to "Knockout countdown".
 
 Then connect all of your questions to a competition-module which need to have the checkbox "Knockout competition" filled out. 
