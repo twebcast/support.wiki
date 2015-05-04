@@ -37,7 +37,7 @@ When you open your first question there will be info about how many "correct ans
 **Settings:**
 
 
-Make all your questions for your competition, you can use all types of questions that Twebcast supports. Don´t forget to set correct answer and set result style to "Knockout countdown".
+Make all your questions for your competition, you can use all types of questions that Twebcast supports. Within the setting "Knockout competition limit" you can set a funnel value for that specific question. Don´t forget to set correct answer and set result style to "Knockout countdown".
 
 Then connect all of your questions to a competition-module which need to have the checkbox "Knockout competition" filled out. 
 <br>In this module you also can set:<br><BR>
