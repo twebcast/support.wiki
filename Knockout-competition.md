@@ -25,6 +25,13 @@ You can manually end a competition by going to the result of the final quiz ques
 
 The final result will always show as many in the top list as defined in the competition settings
 
+**control view**
+In the control view there will show up a blue bar with info about the competition. This info bar will only be visible when you standing on a module that belongs to a knock out competition.
+
+Before the first question is asked there will be information about how many "tickets" that the system has handed out. Everyone with a ticket has the right to participate in the game. There is also info about if there are any "ticket limit".
+
+When you open your first question there will be info about how many "correct answers" that the system has got instead of tickets. You can also read how many "no answer" there are. If there are a funnel on that question you can read that under "limit" And it also shows the target value(number of finalists). 
+
 **Settings:**
 
 
