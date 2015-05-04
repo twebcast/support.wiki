@@ -28,10 +28,11 @@ The final result will always show as many in the top list as defined in the comp
 **Settings:**
 
 
-Make all your questions for your competition, you can use all types of questions that Twebcast supports. Don´t forget to set correct answer and set resultstyle to "Knockout countdown".
+Make all your questions for your competition, you can use all types of questions that Twebcast supports. Don´t forget to set correct answer and set result style to "Knockout countdown".
 
 Then connect all of your questions to a competition-module which need to have the checkbox "Knockout competition" filled out. 
 <br>In this module you also can set:<br><BR>
 **"final goal"** use this if you want more than on participant into a final instead of one alone winner.<BR><BR>
 **"participant limit"** If you only want to allow a specific number of competitors (for example arenas)
 <BR><BR>**"pre final"** This sets a slide that show before the final result. Very useful since you never know which question to be the last one. But if you use this setting and make a slide that says for example   "we know have a result" everyone in the team knows whats coming up.
+<BR><BR>**"final slide"** sets a background for the final result
