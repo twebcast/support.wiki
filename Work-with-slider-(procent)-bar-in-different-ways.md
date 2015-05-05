@@ -6,6 +6,6 @@ Default 0, 100, 10 results in a slider from 0 to 100 which will display result i
 
 -This has another advantage since you can change whats saved in the statics without change the button /option for the participants. 
 
-You also use this settings to change the appearance of the image collage. Read more about this under the wiki for "image collage" 
+You also use this settings to change the appearance of the photo collage. Read more about this under the wiki for **"Photo collage"** 
 
 
