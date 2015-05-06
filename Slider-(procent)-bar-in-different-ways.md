@@ -1,3 +1,5 @@
+# Slider can be used for different proposes 
+
 Within the slider option you can also change the values on the slider to words.
 To do so you need to set a value on the "answer" for each option. i.e. (1)bra, (2)bättre, (3)bäst 
 
