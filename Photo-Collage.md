@@ -1,3 +1,5 @@
+# Info about how to change the result view of Photo collage
+
 imagesBeforeShuffle
 timeToHighlight
 timeToWaitUntilNextHighligt
