@@ -5,7 +5,7 @@ transition
 rotation
 margin
 
-dessa har värdena 3, 5, 10, 2, 0, 20 som standard
+dessa har värdena 3, 5, 10, 2, 0, 20 som standard (i slider settings)
 
 för att ändra något av värdena krävs en sträng på minst 4 av de första värdena i slider settings. Detta eftersom det ju står 3 värden där som standard. Så det måste vara minst 1 till. Och dom måste komma i rätt ordning. Så vill man bra ändra marginal men i övrigt ha kvar standardinställningar måste man skriva 
 3, 5, 10, 2, 0, 0 
